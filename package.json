@@ -1,0 +1,45 @@
+{
+  "name": "@msbel/openclaw-sga-mcts-atoms",
+  "version": "1.0.0",
+  "description": "Plan-time atom retrieval for OpenClaw — distill past Inspector-approved runs into reusable tool-use sequences (arXiv 2604.14712)",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "python/",
+    "README.md",
+    "LICENSE"
+  ],
+  "openclaw": {
+    "extensions": ["./index.js"],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": "2026.3.24-beta.2"
+    }
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "sga-mcts",
+    "atom-retrieval",
+    "agent-memory",
+    "vector-search",
+    "lancedb",
+    "captain-planner",
+    "alcyone"
+  ],
+  "homepage": "https://github.com/msbel5/openclaw-sga-mcts-atoms#readme",
+  "bugs": {
+    "url": "https://github.com/msbel5/openclaw-sga-mcts-atoms/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/msbel5/openclaw-sga-mcts-atoms.git"
+  },
+  "author": "Muhammet Sıddık Bel <msbel5@gmail.com> (https://msbel.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

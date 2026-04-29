@@ -1,0 +1,36 @@
+{
+  "id": "sga-mcts-atoms",
+  "name": "SGA-MCTS Atom Retrieval",
+  "description": "Phase 3 #3 — distill past Inspector-APPROVED runs into reusable atoms, retrieve at plan time via vector similarity. Wraps ~/.openclaw/sga_mcts/atom_extractor.py + atom_retriever.py.",
+  "kind": "tool",
+  "version": "1.0.0",
+  "author": "alcyone",
+  "homepage": "https://github.com/msbel5/alcyone-experiments/tree/agent/sga-mcts-v1",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "extractorPython": {
+        "type": "string",
+        "default": "/home/msbel/.openclaw/sga_mcts/.venv/bin/python",
+        "description": "Path to the Python interpreter with lancedb + openai"
+      },
+      "extractorScript": {
+        "type": "string",
+        "default": "/home/msbel/.openclaw/sga_mcts/atom_extractor.py"
+      },
+      "retrieverScript": {
+        "type": "string",
+        "default": "/home/msbel/.openclaw/sga_mcts/atom_retriever.py"
+      },
+      "autoExtractOnAgentEnd": {
+        "type": "boolean",
+        "default": true,
+        "description": "When agent_end fires with approved session, auto-extract atom"
+      }
+    }
+  }
+}
